@@ -19,8 +19,7 @@ news_items = {
 def index():
     name = "Suraphus"
     time = datetime.now()
-    print(news_items.values())
-    return render_template('index.html', 
+    return render_template('index.html',
                            name = name,
                            time = time,
                            news_items = news_items.values())
